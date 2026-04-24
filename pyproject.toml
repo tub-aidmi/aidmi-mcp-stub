@@ -1,0 +1,14 @@
+[project]
+name = "aidmi-mcp-stub"
+version = "0.1.0"
+description = "AidMi MCP stdio server stub (PoC)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp[cli]>=1.27"]
+
+[project.scripts]
+aidmi-mcp-stub = "aidmi_mcp_stub:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
