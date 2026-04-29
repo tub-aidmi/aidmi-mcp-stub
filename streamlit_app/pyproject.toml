@@ -1,0 +1,14 @@
+[project]
+name = "crm-streamlit"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27.0",
+    "mcp>=1.27.0",
+    "openai>=1.55.0",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.40.0",
+]
+
+[tool.uv]
+package = false
